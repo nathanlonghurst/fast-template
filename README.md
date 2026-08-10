@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/assets/fastapi-1password-logo.png" alt="FastAPI + 1Password" width="500">
+</p>
+
 # FastAPI 1Password Template
 
 > <sub>⚠️ This is a **template repository** — don't clone or fork it to start a project. Use GitHub's **"Use this template"** button so your new repo starts with a clean history and its own `origin`. See [Quick Start](#quick-start).</sub>
